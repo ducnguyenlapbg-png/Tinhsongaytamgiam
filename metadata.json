@@ -1,0 +1,6 @@
+{
+  "name": "Tính ngày tạm giam & Tuổi",
+  "description": "Ứng dụng chuyên dụng tính số ngày tạm giam, ngày kết thúc và tính tuổi chính xác theo định dạng dd/mm/yyyy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
